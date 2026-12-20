@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jeu pierre feuille ciseaux contre ordinateur">
+  <title>Pierre–Feuille–Ciseaux</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+</head>
+<body>
+<main class="game"><a class="back-link" href="../index.html">← Tous les projets</a><header><p class="eyebrow">Mini-jeu</p><h1>Pierre · Feuille · Ciseaux</h1><p>Choisissez votre coup et essayez de battre l’ordinateur.</p></header><section class="scoreboard"><article><span>Vous</span><strong id="player-score">0</strong></article><article><span>Ordinateur</span><strong id="computer-score">0</strong></article></section><section class="play-area"><h2>Faites votre choix</h2><div class="choices"><button class="choice" data-choice="rock" type="button"><span>✊</span>Pierre</button><button class="choice" data-choice="paper" type="button"><span>✋</span>Feuille</button><button class="choice" data-choice="scissors" type="button"><span>✌️</span>Ciseaux</button></div><div class="round" aria-live="polite"><p id="round-choices">Vous : — · Ordinateur : —</p><h2 id="round-result">À vous de jouer !</h2><p id="round-message">Le premier à 5 points gagne la partie.</p></div><button id="reset-button" class="reset-button" type="button">Rejouer / Réinitialiser</button></section><section class="history"><h2>Historique des manches</h2><ol id="history-list"><li>Les résultats apparaîtront ici.</li></ol></section></main>
+</body>
+</html>
