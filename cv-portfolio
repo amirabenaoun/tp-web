@@ -1,1 +1,220 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personnel d'Amira Ben Aoun, étudiante en Business Computing à l'ESEN.">
+    <title>Amira Ben Aoun | CV Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="#top">Amira Ben Aoun</a>
+
+    <nav aria-label="Navigation principale">
+        <a href="#about">Profil</a>
+        <a href="#education">Formation</a>
+        <a href="#skills">Compétences</a>
+        <a href="#languages">Langues</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="theme-toggle" class="outline-btn" type="button">
+        Mode sombre
+    </button>
+</header>
+
+<main id="top">
+
+    <!-- PROFIL -->
+    <section class="profile section" id="about">
+
+        <div class="avatar" role="img" aria-label="Photo de profil">
+            Photo
+        </div>
+
+        <div>
+            <p class="tag">Étudiante en Business Computing</p>
+
+            <h1>
+                Bonjour, moi c'est
+                <span>Amira Ben Aoun</span>.
+            </h1>
+
+            <p>
+                Je suis étudiante en Business Computing à l'École
+                Supérieure de l'Économie Numérique (ESEN).
+                Je m'intéresse au développement web, aux technologies
+                numériques et à la création de solutions informatiques.
+                Je souhaite développer mes compétences et acquérir
+                de nouvelles expériences professionnelles.
+            </p>
+
+            <a class="button" href="#contact">
+                Me contacter
+            </a>
+        </div>
+
+    </section>
+
+    <!-- FORMATION -->
+    <section class="section" id="education">
+
+        <h2>Formation</h2>
+
+        <article class="panel">
+            <h3>Business Computing</h3>
+
+            <p>
+                École Supérieure de l'Économie Numérique (ESEN)
+                – Université de la Manouba
+            </p>
+
+            <p>Année universitaire : 2026–2027</p>
+        </article>
+
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section class="section" id="experience">
+
+        <h2>Expériences professionnelles</h2>
+
+        <article class="panel">
+            <h3>À la recherche d'une première expérience</h3>
+
+            <p>
+                Je souhaite mettre en pratique mes connaissances,
+                développer mes compétences et découvrir le monde
+                professionnel à travers de nouvelles opportunités.
+            </p>
+        </article>
+
+    </section>
+
+    <!-- COMPETENCES -->
+    <section class="section" id="skills">
+
+        <h2>Compétences</h2>
+
+        <div class="skill-list">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>SQL</span>
+        </div>
+
+    </section>
+
+    <!-- LANGUES -->
+    <section class="section" id="languages">
+
+        <h2>Langues</h2>
+
+        <div class="skill-list">
+            <span>Arabe</span>
+            <span>Français</span>
+            <span>Anglais</span>
+        </div>
+
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projects">
+
+        <h2>Projets</h2>
+
+        <article class="panel">
+            <h3>Projets académiques</h3>
+
+            <p>
+                Cette section sera enrichie avec mes futurs projets
+                universitaires et mes réalisations dans le domaine
+                du développement web et de l'informatique.
+            </p>
+        </article>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+
+        <h2>Contact</h2>
+
+        <article class="panel">
+
+            <p>
+                <strong>Email :</strong>
+                <a href="mailto:amira.benaoun@esen.tn">
+                    amira.benaoun@esen.tn
+                </a>
+            </p>
+
+            <p>
+                <strong>Téléphone :</strong>
+                <a href="tel:+21655148698">
+                    +216 55 148 698
+                </a>
+            </p>
+
+        </article>
+
+        <form id="contact-form" class="panel form">
+
+            <h3>Envoyez-moi un message</h3>
+
+            <label for="contact-name">Nom</label>
+            <input
+                id="contact-name"
+                name="name"
+                type="text"
+                required
+                minlength="2"
+            >
+
+            <label for="contact-email">Adresse e-mail</label>
+            <input
+                id="contact-email"
+                name="email"
+                type="email"
+                required
+            >
+
+            <label for="contact-message">Message</label>
+            <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                required
+                minlength="10"
+            ></textarea>
+
+            <button class="button" type="submit">
+                Envoyer
+            </button>
+
+            <p id="contact-feedback" class="feedback" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<button id="back-top" class="back-top" type="button" aria-label="Retour en haut">
+    ↑
+</button>
+
+<footer>
+    © 2026 Amira Ben Aoun · Portfolio personnel
+</footer>
+
+</body>
+</html>
+
